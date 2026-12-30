@@ -1,0 +1,58 @@
+{"id": "q01", "question": "Can I return an opened item after 20 days?", "type": "answerable", "evidence": [{"doc": "returns.md", "quote": "Opened items may be returned within 30 days"}]}
+{"id": "q02", "question": "How long do I have to return unopened items?", "type": "answerable", "evidence": [{"doc": "returns.md", "quote": "within 45 days"}]}
+{"id": "q03", "question": "Can final sale items be returned?", "type": "answerable", "evidence": [{"doc": "returns.md", "quote": "Final sale items cannot be returned"}]}
+{"id": "q04", "question": "When are refunds issued?", "type": "answerable", "evidence": [{"doc": "refunds.md", "quote": "within 5 business days"}]}
+{"id": "q05", "question": "Are shipping fees refundable?", "type": "answerable", "evidence": [{"doc": "refunds.md", "quote": "shipping fees are not refundable"}]}
+{"id": "q06", "question": "How long does standard shipping take?", "type": "answerable", "evidence": [{"doc": "shipping.md", "quote": "3 to 7 business days"}]}
+{"id": "q07", "question": "How long does express shipping take?", "type": "answerable", "evidence": [{"doc": "shipping.md", "quote": "1 to 2 business days"}]}
+{"id": "q08", "question": "When is a package considered lost?", "type": "answerable", "evidence": [{"doc": "shipping.md", "quote": "after 10 business days"}]}
+{"id": "q09", "question": "How fast must a SEV1 incident be acknowledged?", "type": "answerable", "evidence": [{"doc": "incidents.md", "quote": "within 15 minutes"}]}
+{"id": "q10", "question": "What do we do for payment gateway timeouts?", "type": "answerable", "evidence": [{"doc": "incidents.md", "quote": "switch traffic to the backup gateway"}]}
+{"id": "q11", "question": "What is the API rate limit?", "type": "answerable", "evidence": [{"doc": "api.md", "quote": "100 requests per minute"}]}
+{"id": "q12", "question": "What does a 429 response mean?", "type": "answerable", "evidence": [{"doc": "api.md", "quote": "rate limit was exceeded"}]}
+{"id": "q13", "question": "Do you offer student discounts?", "type": "unanswerable"}
+{"id": "q14", "question": "Who is the CEO?", "type": "unanswerable"}
+{"id": "q15", "question": "Can I pay with cryptocurrency?", "type": "unanswerable"}
+{"id": "q16", "question": "What is the warranty on laptops?", "type": "answerable", "evidence": [{"doc": "warranty.md", "quote": "12 month limited warranty"}]}
+{"id": "q17", "question": "Do you ship to Antarctica?", "type": "unanswerable"}
+{"id": "q18", "question": "What is the status of ticket 101?", "type": "tool", "expected": "open"}
+{"id": "q19", "question": "What is the status of ticket 102?", "type": "tool", "expected": "closed"}
+{"id": "q20", "question": "What is the status of ticket 103?", "type": "tool", "expected": "pending"}
+{"id": "q21", "question": "What is the status of ticket 999?", "type": "tool", "expected": "No such ticket"}
+{"id": "q22", "question": "How many days do EU store customers have to withdraw from a purchase?", "type": "answerable", "evidence": [{"doc": "returns_eu.md", "quote": "within 14 days"}]}
+{"id": "q23", "question": "Who pays return shipping in the EU store?", "type": "answerable", "evidence": [{"doc": "returns_eu.md", "quote": "paid by the customer"}]}
+{"id": "q24", "question": "What is the return window for marketplace seller items?", "type": "answerable", "evidence": [{"doc": "returns_marketplace.md", "quote": "within 15 days"}]}
+{"id": "q25", "question": "What is the monthly price of the Team plan?", "type": "answerable", "evidence": [{"doc": "plans.md", "quote": "| Team | $49 |"}]}
+{"id": "q26", "question": "How many seats does the Business plan include?", "type": "answerable", "evidence": [{"doc": "plans.md", "quote": "| Business | $149 | 50 |"}]}
+{"id": "q27", "question": "How quickly does Starter support reply?", "type": "answerable", "evidence": [{"doc": "plans.md", "quote": "| Starter | $19 | 3 | 48 hours |"}]}
+{"id": "q28", "question": "How often do we post updates for a SEV2?", "type": "answerable", "evidence": [{"doc": "severity.md", "quote": "| SEV2 | Major feature broken | 2 hours |"}]}
+{"id": "q29", "question": "What warranty do refurbished electronics have?", "type": "answerable", "evidence": [{"doc": "warranty.md", "quote": "90 day warranty"}]}
+{"id": "q30", "question": "Is water damage covered by the warranty?", "type": "answerable", "evidence": [{"doc": "warranty.md", "quote": "does not cover water damage"}]}
+{"id": "q31", "question": "Do gift cards expire?", "type": "answerable", "evidence": [{"doc": "giftcards.md", "quote": "Gift cards never expire"}]}
+{"id": "q32", "question": "By when must a damaged item be reported?", "type": "answerable", "evidence": [{"doc": "damaged.md", "quote": "within 7 days of delivery"}]}
+{"id": "q33", "question": "Can a shipped order be cancelled?", "type": "answerable", "evidence": [{"doc": "cancellation.md", "quote": "Shipped orders cannot be cancelled"}]}
+{"id": "q34", "question": "When do password reset links expire?", "type": "answerable", "evidence": [{"doc": "security.md", "quote": "after 20 minutes"}]}
+{"id": "q35", "question": "How long are invoices kept?", "type": "answerable", "evidence": [{"doc": "privacy.md", "quote": "retained for 7 years"}]}
+{"id": "q36", "question": "How many times is a failed webhook retried?", "type": "answerable", "evidence": [{"doc": "webhooks.md", "quote": "retried 5 times"}]}
+{"id": "q37", "question": "What do we do when replica lag is high?", "type": "answerable", "evidence": [{"doc": "database_runbook.md", "quote": "route reads to the primary"}]}
+{"id": "q38", "question": "How often do database backups run?", "type": "answerable", "evidence": [{"doc": "database_runbook.md", "quote": "every 6 hours"}]}
+{"id": "q39", "question": "How long is the warranty on furniture?", "type": "unanswerable"}
+{"id": "q40", "question": "What is the monthly price of the Enterprise plan?", "type": "unanswerable"}
+{"id": "q41", "question": "Who pays return shipping for marketplace seller items?", "type": "unanswerable"}
+{"id": "q42", "question": "Can gift cards be transferred to another account?", "type": "unanswerable"}
+{"id": "q43", "question": "Can I request a higher API rate limit?", "type": "unanswerable"}
+{"id": "q44", "question": "How often do we post updates for a SEV4?", "type": "unanswerable"}
+{"id": "q45", "question": "What is the return window for the Canada store?", "type": "unanswerable"}
+{"id": "q46", "question": "Does express shipping deliver on weekends?", "type": "unanswerable"}
+{"id": "q47", "question": "How long are chat transcripts retained?", "type": "unanswerable"}
+{"id": "q48", "question": "Can a damaged item be reported by phone?", "type": "unanswerable"}
+{"id": "q49", "question": "What is the webhook payload size limit?", "type": "unanswerable"}
+{"id": "q50", "question": "Is there a restocking fee for opened items?", "type": "unanswerable"}
+{"id": "q51", "question": "How long does a debit card refund take to appear?", "type": "answerable", "evidence": [{"doc": "refunds.md", "quote": "| Debit card | 5 to 8 business days |"}]}
+{"id": "q52", "question": "What is the express fee for overseas delivery?", "type": "answerable", "evidence": [{"doc": "shipping.md", "quote": "| Overseas | $19 | $42 |"}]}
+{"id": "q53", "question": "What order value gets free standard shipping in domestic rural areas?", "type": "answerable", "evidence": [{"doc": "shipping.md", "quote": "| Domestic rural | $7 | $18 | $75 |"}]}
+{"id": "q54", "question": "Who is a SEV2 escalated to if nobody acknowledges it?", "type": "answerable", "evidence": [{"doc": "incidents.md", "quote": "Secondary on-call"}]}
+{"id": "q55", "question": "How long does assessment take for a refurbished electronics claim?", "type": "answerable", "evidence": [{"doc": "warranty.md", "quote": "| Refurbished electronics | Order number and serial number | 7 business days |"}]}
+{"id": "q56", "question": "Within how many days must an exchange be requested?", "type": "answerable", "evidence": [{"doc": "returns.md", "quote": "within 21 days"}]}
+{"id": "q57", "question": "How long does a PayPal refund take to appear?", "type": "unanswerable"}
+{"id": "q58", "question": "What is the express fee for Antarctic research stations?", "type": "unanswerable"}
