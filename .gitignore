@@ -1,0 +1,4 @@
+requests.jsonl
+__pycache__/
+.venv/
+.llm_cache/
