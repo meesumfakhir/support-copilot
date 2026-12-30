@@ -32,3 +32,16 @@ Later full runs fail on a drop of more than 0.05 or p95 above MAX_P95_MS (defaul
 - Mock mode quotes one matching line; its embeddings are not semantic.
 - Checks prove quotes and numbers exist in sources, not that the answer follows from them.
 - Synthetic corpus. No reranker, UI or MCP server.
+ 
+## Demo (60 seconds, silent)
+
+Cited answer, refusal, ticket lookup, eval gate, and CI runs.
+
+The terminal section runs in offline mock mode (a simple word matcher). Individual `FAIL` lines are known mock limitations already accounted for in the baseline, so the first run still passes the gate. The second run enables superseded policies, scores drop, and the gate fails with exit code 1.
+
+Live baseline (`openai/gpt-oss-20b` via Groq, 58 self-written questions on small sample docs): recall@3 100%, correct citation 100%, refusal 17/18.
+
+
+
+https://github.com/user-attachments/assets/0d6f2fe1-3aa5-455c-8c64-1143ef703b2e
+
